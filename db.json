@@ -1,0 +1,106 @@
+{
+  "users": [
+    {
+      "id": "92d6",
+      "username": "mallesh",
+      "email": "mallesh@gmail.com",
+      "password": "mallesh123"
+    },
+    {
+      "id": "2723",
+      "username": "sravan",
+      "email": "sravan@gmail.com",
+      "password": "sravan123"
+    },
+    {
+      "id": "c4e9",
+      "username": "mohan",
+      "email": "mohan@gmail.com",
+      "password": "mohan123"
+    },
+    {
+      "id": "3137",
+      "username": "vamshi",
+      "email": "vamshi@gmail.com",
+      "password": "vamshi123"
+    },
+    {
+      "id": "25a0",
+      "username": "naresh",
+      "email": "naresh@gmail.com",
+      "password": "naresh123"
+    }
+  ],
+  "todos": [
+    {
+      "id": "0474",
+      "todo": "learn react",
+      "isCompleted": false,
+      "date": "5:59:22 PM",
+      "user_id": "92d6"
+    },
+    {
+      "id": "cc37",
+      "todo": "learn python",
+      "isCompleted": true,
+      "date": "5:59:29 PM",
+      "user_id": "92d6"
+    },
+    {
+      "id": "b5c7",
+      "todo": "learn sap",
+      "isCompleted": false,
+      "date": "12:57:55 PM",
+      "user_id": "3137"
+    },
+    {
+      "id": "9801",
+      "todo": "mallesh",
+      "isCompleted": false,
+      "date": "3:19:48 PM",
+      "user_id": "3137"
+    },
+    {
+      "id": "b702",
+      "todo": "learn car",
+      "isCompleted": false,
+      "date": "3:22:18 PM",
+      "user_id": "92d6"
+    },
+    {
+      "id": "504e",
+      "todo": "learn sql",
+      "isCompleted": true,
+      "date": "3:22:28 PM",
+      "user_id": "92d6"
+    },
+    {
+      "id": "6494",
+      "todo": "learn power bi",
+      "isCompleted": false,
+      "date": "9:24:42 PM",
+      "user_id": "92d6"
+    },
+    {
+      "id": "5a6c",
+      "todo": "cutting cake for vamshi",
+      "isCompleted": false,
+      "date": "9:36:33 PM",
+      "user_id": "25a0"
+    },
+    {
+      "id": "58bd",
+      "todo": "earn money from rapido",
+      "isCompleted": true,
+      "date": "9:36:52 PM",
+      "user_id": "25a0"
+    },
+    {
+      "id": "31fe",
+      "todo": "pickup raju from metro",
+      "isCompleted": false,
+      "date": "9:49:48 PM",
+      "user_id": "25a0"
+    }
+  ]
+}
